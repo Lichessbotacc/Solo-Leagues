@@ -1,19 +1,19 @@
-1. @DarkOnCrack: 8506 (2.0x boost next arena)
+1. @DarkOnCrack: 8506 (1.9x boost next arena)
 2. @AndiPeak: 964
-3. @checknight1: 782
+3. @checknight1: 782 (1.8x boost next arena)
 4. @Chess_Training_2021: 648
 5. @TacticalMonkey: 631
 6. @VariantsMain: 604
-7. @Cupidust123: 598 (1.8x boost next arena)
+7. @Cupidust123: 598
 8. @Hufflewitz: 520
-9. @Nathanael01: 486 (1.1x boost next arena)
+9. @Nathanael01: 486
 10. @LucienTupin: 453
 11. @RodriFK: 436
 12. @goatinhisownvenue: 431
 13. @EEAguitarn1: 425
 14. @Nikitosik1708: 413
 15. @cHaKrA25: 391
-16. @ElBasmgy: 356 (1.3x boost next arena)
+16. @ElBasmgy: 356
 17. @zooz-Zerk: 346
 18. @Cold_Sewy12: 345
 19. @ChessClassic_555: 339
@@ -24,7 +24,7 @@
 24. @Helokid: 307
 25. @zanycolourfulwindow: 290
 26. @mdunlop: 281
-27. @MedvedevIvan333: 263 (1.9x boost next arena)
+27. @MedvedevIvan333: 263
 28. @Nu_Aspect: 258
 29. @Dhruvvaaa: 254
 30. @mike-bear: 251
@@ -37,8 +37,8 @@
 37. @mrsst: 200
 38. @sinrevancha: 174
 39. @vwz: 168
-40. @Anon1mouse: 165 (1.2x boost next arena)
-41. @NURALIII: 161 (1.4x boost next arena)
+40. @Anon1mouse: 165
+41. @NURALIII: 161
 42. @rafaelpoulet: 160
 43. @natalia09v: 158
 44. @ManrajKnl: 153
@@ -74,7 +74,7 @@
 74. @Tipchess: 106
 75. @HiHelloHey: 101
 76. @vlad2303: 99
-77. @ItsmeNiranjan1: 99 (1.7x boost next arena)
+77. @ItsmeNiranjan1: 99
 78. @VrkAAA: 98
 79. @S_E_C_R_E_T: 98
 80. @Last_Suspect: 97
