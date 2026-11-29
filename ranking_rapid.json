@@ -1,9 +1,9 @@
 {
-  "last_processed_tournament": "nRpy0Dyh",
+  "last_processed_tournament": "xfTU7rdX",
   "players": {
     "stambul65": {
-      "points": 2408,
-      "booster": null
+      "points": 2430,
+      "booster": 2.0
     },
     "Conrad_Gagnon": {
       "points": 689,
@@ -23,18 +23,18 @@
     },
     "tomkruz88": {
       "points": 331,
-      "booster": 1.8
+      "booster": null
     },
     "xdxdboxjaja": {
-      "points": 254,
-      "booster": null
+      "points": 275,
+      "booster": 1.9
     },
     "Sinus314159": {
       "points": 220,
-      "booster": 1.5
+      "booster": null
     },
     "Ozgur3838": {
-      "points": 174,
+      "points": 176,
       "booster": null
     },
     "kubak5": {
@@ -47,7 +47,7 @@
     },
     "Evgeny86": {
       "points": 145,
-      "booster": 1.4
+      "booster": null
     },
     "Sanjaya_BKD": {
       "points": 125,
@@ -107,10 +107,10 @@
     },
     "abdulghaffar77": {
       "points": 63,
-      "booster": 2.0
+      "booster": null
     },
     "urko66": {
-      "points": 60,
+      "points": 62,
       "booster": null
     },
     "MEGA_KOT": {
@@ -118,7 +118,7 @@
       "booster": null
     },
     "german11": {
-      "points": 54,
+      "points": 56,
       "booster": null
     },
     "mang0sunr1s3": {
@@ -129,12 +129,12 @@
       "points": 46,
       "booster": null
     },
+    "Bleak_Mind_Emptiness": {
+      "points": 44,
+      "booster": 1.1
+    },
     "Slightly_Under_2800": {
       "points": 43,
-      "booster": null
-    },
-    "Bleak_Mind_Emptiness": {
-      "points": 42,
       "booster": null
     },
     "mfarraj": {
@@ -171,7 +171,7 @@
     },
     "FabianTorres27": {
       "points": 26,
-      "booster": 1.9
+      "booster": null
     },
     "Kartomil2014": {
       "points": 25,
@@ -211,7 +211,7 @@
     },
     "healLan": {
       "points": 22,
-      "booster": 1.1
+      "booster": null
     },
     "Dede_Suriyana": {
       "points": 21,
@@ -219,7 +219,7 @@
     },
     "noEcUI": {
       "points": 21,
-      "booster": 1.7
+      "booster": null
     },
     "cheesynoob": {
       "points": 20,
@@ -311,7 +311,7 @@
     },
     "serifce": {
       "points": 16,
-      "booster": 1.6
+      "booster": null
     },
     "souheel_twaish": {
       "points": 15,
@@ -336,6 +336,10 @@
     "Jadonthomas": {
       "points": 13,
       "booster": null
+    },
+    "Conrad_GAGNON": {
+      "points": 13,
+      "booster": 1.8
     },
     "TGY2026": {
       "points": 12,
@@ -363,7 +367,7 @@
     },
     "Shaikshabir": {
       "points": 12,
-      "booster": 1.3
+      "booster": null
     },
     "timothyemmanuel": {
       "points": 11,
@@ -384,6 +388,10 @@
     "TheNetheriteTrident": {
       "points": 11,
       "booster": null
+    },
+    "mev_rickzw": {
+      "points": 11,
+      "booster": 1.7
     },
     "PawlakJan": {
       "points": 10,
@@ -463,7 +471,15 @@
     },
     "LYDRK": {
       "points": 8,
-      "booster": 1.2
+      "booster": null
+    },
+    "Nthanda0": {
+      "points": 8,
+      "booster": 1.6
+    },
+    "Pakhomoff": {
+      "points": 8,
+      "booster": 1.5
     },
     "ZoTsihoarana": {
       "points": 7,
@@ -532,6 +548,14 @@
     "DUKE_101": {
       "points": 6,
       "booster": null
+    },
+    "Smememe": {
+      "points": 6,
+      "booster": null
+    },
+    "Thabang-Nate": {
+      "points": 6,
+      "booster": 1.2
     },
     "longsonicc": {
       "points": 5,
@@ -617,10 +641,6 @@
       "points": 4,
       "booster": null
     },
-    "Smememe": {
-      "points": 4,
-      "booster": null
-    },
     "omar2240": {
       "points": 4,
       "booster": null
@@ -652,6 +672,10 @@
     "josuealexander221": {
       "points": 4,
       "booster": null
+    },
+    "Tunquelen": {
+      "points": 4,
+      "booster": 1.4
     },
     "OneOfTheWorldsBest": {
       "points": 3,
@@ -741,10 +765,6 @@
       "points": 3,
       "booster": null
     },
-    "Thabang-Nate": {
-      "points": 3,
-      "booster": null
-    },
     "Jozingboy123": {
       "points": 3,
       "booster": null
@@ -756,6 +776,10 @@
     "Mister_Sicilian": {
       "points": 3,
       "booster": null
+    },
+    "Mysticfirechess": {
+      "points": 3,
+      "booster": 1.3
     },
     "kenedyKimutai": {
       "points": 2,
@@ -1310,6 +1334,18 @@
       "booster": null
     },
     "Nishaakuchota5145": {
+      "points": 0,
+      "booster": null
+    },
+    "SWorder1978": {
+      "points": 0,
+      "booster": null
+    },
+    "Undertakerm": {
+      "points": 0,
+      "booster": null
+    },
+    "Usausa7": {
       "points": 0,
       "booster": null
     }
