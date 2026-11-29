@@ -1,9 +1,9 @@
 {
-  "last_processed_tournament": "8yS1bex8",
+  "last_processed_tournament": "KNkWg9zd",
   "players": {
     "stambul65": {
-      "points": 7600,
-      "booster": 1.9
+      "points": 7643,
+      "booster": 2.0
     },
     "DarkOnCrack": {
       "points": 2876,
@@ -17,21 +17,21 @@
       "points": 1291,
       "booster": null
     },
-    "tunu2011": {
-      "points": 1011,
-      "booster": null
-    },
     "dadada112": {
-      "points": 1004,
-      "booster": null
+      "points": 1018,
+      "booster": 1.7
+    },
+    "tunu2011": {
+      "points": 1014,
+      "booster": 1.3
     },
     "schwarzerrabe": {
-      "points": 975,
-      "booster": null
+      "points": 983,
+      "booster": 1.5
     },
     "manyathela2250": {
       "points": 928,
-      "booster": 1.5
+      "booster": null
     },
     "kubak5": {
       "points": 829,
@@ -90,8 +90,8 @@
       "booster": null
     },
     "JancoGj": {
-      "points": 271,
-      "booster": null
+      "points": 282,
+      "booster": 1.6
     },
     "Livoncik": {
       "points": 265,
@@ -259,7 +259,7 @@
     },
     "chesslh": {
       "points": 87,
-      "booster": 1.2
+      "booster": null
     },
     "CheesekinG7273": {
       "points": 85,
@@ -355,7 +355,7 @@
     },
     "alehin2021": {
       "points": 59,
-      "booster": 2.0
+      "booster": null
     },
     "tronixpms": {
       "points": 58,
@@ -595,11 +595,11 @@
     },
     "gaelitonieto77": {
       "points": 35,
-      "booster": 1.8
+      "booster": null
     },
     "milchvo": {
       "points": 34,
-      "booster": 1.1
+      "booster": null
     },
     "shailesh777": {
       "points": 33,
@@ -875,7 +875,7 @@
     },
     "kollen8": {
       "points": 21,
-      "booster": 1.7
+      "booster": null
     },
     "Riti_Rahman": {
       "points": 20,
@@ -923,7 +923,7 @@
     },
     "caldillo": {
       "points": 20,
-      "booster": 1.3
+      "booster": null
     },
     "TheoSpieler": {
       "points": 19,
@@ -1029,6 +1029,14 @@
       "points": 17,
       "booster": null
     },
+    "Coup_de_Grace": {
+      "points": 17,
+      "booster": 1.9
+    },
+    "Martin_Juen": {
+      "points": 17,
+      "booster": 1.8
+    },
     "BauernWeisheit": {
       "points": 16,
       "booster": null
@@ -1087,7 +1095,7 @@
     },
     "Bilema": {
       "points": 15,
-      "booster": 1.6
+      "booster": null
     },
     "Shishir72": {
       "points": 14,
@@ -1159,7 +1167,7 @@
     },
     "DeshvaGG": {
       "points": 13,
-      "booster": 1.4
+      "booster": null
     },
     "quesitomaster123": {
       "points": 12,
@@ -1505,6 +1513,10 @@
       "points": 7,
       "booster": null
     },
+    "Nthanda0": {
+      "points": 7,
+      "booster": 1.2
+    },
     "laris116": {
       "points": 6,
       "booster": null
@@ -1797,10 +1809,6 @@
       "points": 4,
       "booster": null
     },
-    "Nthanda0": {
-      "points": 4,
-      "booster": null
-    },
     "Mohammad_mahrad": {
       "points": 4,
       "booster": null
@@ -1920,6 +1928,10 @@
     "Mark_Sheyda": {
       "points": 3,
       "booster": null
+    },
+    "Usausa7": {
+      "points": 3,
+      "booster": 1.4
     },
     "szefunio1": {
       "points": 2,
@@ -2180,6 +2192,10 @@
     "Drewsel": {
       "points": 2,
       "booster": null
+    },
+    "mw_30": {
+      "points": 2,
+      "booster": 1.1
     },
     "ISHAN1603": {
       "points": 1,
@@ -2498,6 +2514,18 @@
       "booster": null
     },
     "Bilal612018": {
+      "points": 0,
+      "booster": null
+    },
+    "rushi47": {
+      "points": 0,
+      "booster": null
+    },
+    "foorth": {
+      "points": 0,
+      "booster": null
+    },
+    "serenitiess": {
       "points": 0,
       "booster": null
     }

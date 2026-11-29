@@ -1,11 +1,11 @@
-1. @stambul65: 7600 (1.9x boost next arena)
+1. @stambul65: 7643 (2.0x boost next arena)
 2. @DarkOnCrack: 2876
 3. @tomkruz88: 1345
 4. @Conrad_Gagnon: 1291
-5. @tunu2011: 1011
-6. @dadada112: 1004
-7. @schwarzerrabe: 975
-8. @manyathela2250: 928 (1.5x boost next arena)
+5. @dadada112: 1018 (1.7x boost next arena)
+6. @tunu2011: 1014 (1.3x boost next arena)
+7. @schwarzerrabe: 983 (1.5x boost next arena)
+8. @manyathela2250: 928
 9. @kubak5: 829
 10. @LOST_IN_FUTURE: 543
 11. @mang0sunr1s3: 540
@@ -20,7 +20,7 @@
 20. @krishmar2016: 330
 21. @Ochesage: 315
 22. @german11: 286
-23. @JancoGj: 271
+23. @JancoGj: 282 (1.6x boost next arena)
 24. @Livoncik: 265
 25. @Otelulvesel: 251
 26. @Juggrnaut: 246
@@ -62,7 +62,7 @@
 62. @dark_bird999: 91
 63. @chessrocker2: 87
 64. @Bleak_Mind_Emptiness: 87
-65. @chesslh: 87 (1.2x boost next arena)
+65. @chesslh: 87
 66. @CheesekinG7273: 85
 67. @xxxEugenxxx: 84
 68. @Player9128: 83
@@ -86,7 +86,7 @@
 86. @OneOfTheWorldsBest: 60
 87. @abdulghaffar77: 59
 88. @ayuenmabiei: 59
-89. @alehin2021: 59 (2.0x boost next arena)
+89. @alehin2021: 59
 90. @tronixpms: 58
 91. @O333_KTLC: 57
 92. @affections: 56
