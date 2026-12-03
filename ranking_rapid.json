@@ -1,9 +1,9 @@
 {
-  "last_processed_tournament": "xfTU7rdX",
+  "last_processed_tournament": "H7ERmbgl",
   "players": {
     "stambul65": {
-      "points": 2430,
-      "booster": 2.0
+      "points": 2436,
+      "booster": 1.6
     },
     "Conrad_Gagnon": {
       "points": 689,
@@ -27,7 +27,7 @@
     },
     "xdxdboxjaja": {
       "points": 275,
-      "booster": 1.9
+      "booster": null
     },
     "Sinus314159": {
       "points": 220,
@@ -61,12 +61,12 @@
       "points": 120,
       "booster": null
     },
+    "schwarzerrabe": {
+      "points": 114,
+      "booster": 1.7
+    },
     "Konariq7": {
       "points": 113,
-      "booster": null
-    },
-    "schwarzerrabe": {
-      "points": 110,
       "booster": null
     },
     "rickeyfeb15": {
@@ -113,12 +113,12 @@
       "points": 62,
       "booster": null
     },
+    "german11": {
+      "points": 59,
+      "booster": 1.5
+    },
     "MEGA_KOT": {
       "points": 58,
-      "booster": null
-    },
-    "german11": {
-      "points": 56,
       "booster": null
     },
     "mang0sunr1s3": {
@@ -131,7 +131,7 @@
     },
     "Bleak_Mind_Emptiness": {
       "points": 44,
-      "booster": 1.1
+      "booster": null
     },
     "Slightly_Under_2800": {
       "points": 43,
@@ -181,6 +181,10 @@
       "points": 25,
       "booster": null
     },
+    "Conrad_GAGNON": {
+      "points": 25,
+      "booster": 2.0
+    },
     "farwan55": {
       "points": 24,
       "booster": null
@@ -220,6 +224,10 @@
     "noEcUI": {
       "points": 21,
       "booster": null
+    },
+    "serifce": {
+      "points": 21,
+      "booster": 1.9
     },
     "cheesynoob": {
       "points": 20,
@@ -309,10 +317,6 @@
       "points": 16,
       "booster": null
     },
-    "serifce": {
-      "points": 16,
-      "booster": null
-    },
     "souheel_twaish": {
       "points": 15,
       "booster": null
@@ -336,10 +340,6 @@
     "Jadonthomas": {
       "points": 13,
       "booster": null
-    },
-    "Conrad_GAGNON": {
-      "points": 13,
-      "booster": 1.8
     },
     "TGY2026": {
       "points": 12,
@@ -391,7 +391,11 @@
     },
     "mev_rickzw": {
       "points": 11,
-      "booster": 1.7
+      "booster": null
+    },
+    "KLaSter2024": {
+      "points": 11,
+      "booster": 1.1
     },
     "PawlakJan": {
       "points": 10,
@@ -402,10 +406,6 @@
       "booster": null
     },
     "dxnicsi": {
-      "points": 10,
-      "booster": null
-    },
-    "KLaSter2024": {
       "points": 10,
       "booster": null
     },
@@ -420,6 +420,10 @@
     "Nandos001": {
       "points": 10,
       "booster": null
+    },
+    "mars1120": {
+      "points": 10,
+      "booster": 1.2
     },
     "just_chess12": {
       "points": 9,
@@ -461,10 +465,6 @@
       "points": 8,
       "booster": null
     },
-    "mars1120": {
-      "points": 8,
-      "booster": null
-    },
     "onlyrapidmoves": {
       "points": 8,
       "booster": null
@@ -475,11 +475,11 @@
     },
     "Nthanda0": {
       "points": 8,
-      "booster": 1.6
+      "booster": null
     },
     "Pakhomoff": {
       "points": 8,
-      "booster": 1.5
+      "booster": null
     },
     "ZoTsihoarana": {
       "points": 7,
@@ -555,7 +555,7 @@
     },
     "Thabang-Nate": {
       "points": 6,
-      "booster": 1.2
+      "booster": null
     },
     "longsonicc": {
       "points": 5,
@@ -574,6 +574,10 @@
       "booster": null
     },
     "Scarfire": {
+      "points": 5,
+      "booster": null
+    },
+    "josuealexander221": {
       "points": 5,
       "booster": null
     },
@@ -669,13 +673,17 @@
       "points": 4,
       "booster": null
     },
-    "josuealexander221": {
+    "Tunquelen": {
       "points": 4,
       "booster": null
     },
-    "Tunquelen": {
+    "SreeramPasuladi": {
       "points": 4,
-      "booster": 1.4
+      "booster": 1.3
+    },
+    "Anatolykarpov67": {
+      "points": 4,
+      "booster": 1.8
     },
     "OneOfTheWorldsBest": {
       "points": 3,
@@ -779,7 +787,7 @@
     },
     "Mysticfirechess": {
       "points": 3,
-      "booster": 1.3
+      "booster": null
     },
     "kenedyKimutai": {
       "points": 2,
@@ -901,10 +909,6 @@
       "points": 2,
       "booster": null
     },
-    "SreeramPasuladi": {
-      "points": 2,
-      "booster": null
-    },
     "robertjackson": {
       "points": 2,
       "booster": null
@@ -920,6 +924,10 @@
     "ahmetbeykoftesi": {
       "points": 2,
       "booster": null
+    },
+    "AnilChess2025": {
+      "points": 2,
+      "booster": 1.4
     },
     "NOELIAP11": {
       "points": 1,
@@ -1346,6 +1354,22 @@
       "booster": null
     },
     "Usausa7": {
+      "points": 0,
+      "booster": null
+    },
+    "dablitzmaster": {
+      "points": 0,
+      "booster": null
+    },
+    "P-M2010": {
+      "points": 0,
+      "booster": null
+    },
+    "Josuecito_Adriano": {
+      "points": 0,
+      "booster": null
+    },
+    "White_horse23": {
       "points": 0,
       "booster": null
     }
