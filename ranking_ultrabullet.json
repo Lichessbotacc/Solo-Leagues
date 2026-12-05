@@ -1,5 +1,5 @@
 {
-  "last_processed_tournament": "fcBuHe4N",
+  "last_processed_tournament": "tZ02NPzc",
   "players": {
     "DarkOnCrack": {
       "points": 8506,
@@ -11,7 +11,7 @@
     },
     "checknight1": {
       "points": 782,
-      "booster": 1.8
+      "booster": null
     },
     "Chess_Training_2021": {
       "points": 648,
@@ -35,7 +35,7 @@
     },
     "Nathanael01": {
       "points": 486,
-      "booster": null
+      "booster": 1.7
     },
     "LucienTupin": {
       "points": 453,
@@ -535,7 +535,7 @@
     },
     "Bullinks": {
       "points": 56,
-      "booster": 1.2
+      "booster": null
     },
     "CorporateHandshake": {
       "points": 56,
@@ -915,7 +915,7 @@
     },
     "ITz_Dark": {
       "points": 19,
-      "booster": null
+      "booster": 1.8
     },
     "nubo4ka3": {
       "points": 18,
@@ -927,7 +927,7 @@
     },
     "jet88": {
       "points": 18,
-      "booster": 1.7
+      "booster": null
     },
     "mincart": {
       "points": 17,
@@ -1269,6 +1269,10 @@
       "points": 6,
       "booster": null
     },
+    "annassymi": {
+      "points": 6,
+      "booster": 2.0
+    },
     "POPOIPOIPOI": {
       "points": 5,
       "booster": null
@@ -1287,7 +1291,7 @@
     },
     "Chess_student32": {
       "points": 5,
-      "booster": 1.4
+      "booster": null
     },
     "KTTL_NgPhucNguyen15": {
       "points": 4,
@@ -1354,10 +1358,6 @@
       "booster": null
     },
     "vidhula03": {
-      "points": 4,
-      "booster": null
-    },
-    "annassymi": {
       "points": 4,
       "booster": null
     },
@@ -1595,7 +1595,7 @@
     },
     "eltabaco": {
       "points": 2,
-      "booster": 2.0
+      "booster": 1.4
     },
     "AhmedHassen1": {
       "points": 1,
@@ -1899,7 +1899,7 @@
     },
     "BotKumudan_Chess": {
       "points": 0,
-      "booster": 1.5
+      "booster": null
     },
     "SamuelWisse": {
       "points": 0,
@@ -1915,7 +1915,7 @@
     },
     "Advik10201": {
       "points": 0,
-      "booster": 1.3
+      "booster": null
     },
     "Amarnadh_yadav": {
       "points": 0,
@@ -1931,11 +1931,23 @@
     },
     "Arnav-Aayush": {
       "points": 0,
-      "booster": 1.6
+      "booster": null
     },
     "Nirmala_2015": {
       "points": 0,
-      "booster": 1.1
+      "booster": null
+    },
+    "NTNthienphuc": {
+      "points": 0,
+      "booster": 1.6
+    },
+    "AkhileshR14": {
+      "points": 0,
+      "booster": 1.5
+    },
+    "thorchess420": {
+      "points": 0,
+      "booster": 1.3
     }
   },
   "processed_tournaments": [
