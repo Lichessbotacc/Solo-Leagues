@@ -1,15 +1,15 @@
-1. @stambul65: 7725 (1.8x boost next arena)
+1. @stambul65: 7725
 2. @DarkOnCrack: 2876
 3. @tomkruz88: 1345
 4. @Conrad_Gagnon: 1291
-5. @dadada112: 1033 (1.3x boost next arena)
-6. @tunu2011: 1017
-7. @schwarzerrabe: 1004 (1.6x boost next arena)
-8. @manyathela2250: 935 (1.2x boost next arena)
+5. @dadada112: 1039
+6. @tunu2011: 1023
+7. @schwarzerrabe: 1023 (1.4x boost next arena)
+8. @manyathela2250: 945 (1.2x boost next arena)
 9. @kubak5: 829
 10. @LOST_IN_FUTURE: 543
 11. @mang0sunr1s3: 540
-12. @Scarfire: 498 (1.5x boost next arena)
+12. @Scarfire: 531 (1.7x boost next arena)
 13. @agrzelak: 400
 14. @Pejton_bt: 398
 15. @Konariq7: 396
@@ -19,18 +19,18 @@
 19. @WideSpookySpy: 331
 20. @krishmar2016: 330
 21. @Ochesage: 315
-22. @german11: 288
-23. @JancoGj: 282
-24. @Livoncik: 265
-25. @Otelulvesel: 251
-26. @Juggrnaut: 246
-27. @sheun: 244
-28. @Paul_Rieger: 237
-29. @HUB18: 228
-30. @xdxdboxjaja: 223 (1.4x boost next arena)
-31. @Pro_OTB: 204
-32. @DRUHA12: 190
-33. @babybird1963: 186
+22. @german11: 291
+23. @xdxdboxjaja: 283 (2.0x boost next arena)
+24. @JancoGj: 282
+25. @Livoncik: 265
+26. @Otelulvesel: 251
+27. @Juggrnaut: 246
+28. @sheun: 244
+29. @Paul_Rieger: 237
+30. @HUB18: 228
+31. @babybird1963: 206 (1.6x boost next arena)
+32. @Pro_OTB: 204
+33. @DRUHA12: 190
 34. @Checkmate_Drifters: 184
 35. @lAnzorKablahovl: 177
 36. @Erickvis93: 171
@@ -46,22 +46,22 @@
 46. @Entrenador3talentos: 137
 47. @ispitanik: 136
 48. @Dinoweek: 131
-49. @JOMJR: 123
-50. @matewasfate: 121
-51. @hameidi-moussa: 120
-52. @Pavel15A: 111
-53. @Ozgur3838: 106
-54. @MuhammadElNady55555: 104
-55. @Gyusudhdh_zerk: 102
-56. @VTacademy: 100
-57. @Johnandre_29: 100
-58. @Mayangnabila: 99
-59. @dunk-master: 95
-60. @Coup_de_Grace: 94 (1.9x boost next arena)
-61. @MACAN_BETAWI_KTLC: 93
-62. @GeekingKing: 93
-63. @dark_bird999: 91
-64. @Bleak_Mind_Emptiness: 89
+49. @Coup_de_Grace: 126 (1.5x boost next arena)
+50. @JOMJR: 123
+51. @matewasfate: 121
+52. @hameidi-moussa: 120
+53. @Bleak_Mind_Emptiness: 119 (1.9x boost next arena)
+54. @Ozgur3838: 112 (1.1x boost next arena)
+55. @Pavel15A: 111
+56. @MuhammadElNady55555: 104
+57. @Gyusudhdh_zerk: 102
+58. @VTacademy: 100
+59. @Johnandre_29: 100
+60. @Mayangnabila: 99
+61. @dunk-master: 95
+62. @MACAN_BETAWI_KTLC: 93
+63. @GeekingKing: 93
+64. @dark_bird999: 91
 65. @chessrocker2: 87
 66. @chesslh: 87
 67. @CheesekinG7273: 85
@@ -81,12 +81,12 @@
 81. @DennisBee: 67
 82. @Lena8892: 65
 83. @Fischer2895: 64
-84. @kratos82: 62
-85. @P-M2010: 62 (2.0x boost next arena)
-86. @HugeSmoggyFirebird: 61
-87. @BlackPanda2024: 61
-88. @OneOfTheWorldsBest: 60
-89. @abdulghaffar77: 59
+84. @abdulghaffar77: 63
+85. @kratos82: 62
+86. @P-M2010: 62
+87. @HugeSmoggyFirebird: 61
+88. @BlackPanda2024: 61
+89. @OneOfTheWorldsBest: 60
 90. @ayuenmabiei: 59
 91. @alehin2021: 59
 92. @tronixpms: 58
