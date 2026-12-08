@@ -10,6 +10,7 @@ Usage:
 
 import json
 import os
+import shutil
 import sys
 import time
 import requests
@@ -41,6 +42,34 @@ def save(key, data):
     with open(ranking_file(key), "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
 
+def merge_duplicates(players):
+    """Führt Namen zusammen, die sich nur in Groß-/Kleinschreibung unterscheiden."""
+    merged = {}  # kleingeschriebener Name -> (Anzeigename, Daten)
+    for name, d in players.items():
+        low = name.lower()
+        if low not in merged:
+            merged[low] = (name, d)
+            continue
+        old_name, old = merged[low]
+        print(f"  🔗 Zusammengeführt: {old_name} {old} + {name} {d}")
+        booster = max(old.get("booster") or 0, d.get("booster") or 0) or None
+        merged[low] = (name, {**old, **d,
+                              "points": old["points"] + d["points"],
+                              "booster": booster})
+    return dict(merged.values())
+
+def find_player(players, username):
+    """Sucht ohne Beachtung der Schreibweise und übernimmt die neue Schreibweise."""
+    if username not in players:
+        for name in list(players):
+            if name.lower() == username.lower():
+                players[username] = players.pop(name)
+                print(f"    ✏️  Umbenannt: {name} → {username}")
+                break
+        else:
+            players[username] = {"points": 0, "booster": None}
+    return players[username]
+
 def get_new_tournaments(team_id, last_processed):
     url = f"{API_BASE}/team/{team_id}/arena?status=30"
     resp = requests.get(url, headers=HEADERS_NDJSON, timeout=30)
@@ -70,7 +99,7 @@ def build_ranking_section(sorted_players):
     """Erstellt nur den Ranking-Abschnitt (ab ## Ranking:)."""
     lines = [RANKING_MARKER]
     for i, (u, d) in enumerate(sorted_players[:100], 1):
-        boost = f" ({d['booster']}x boost next arena)" if d["booster"] else ""
+        boost = f" ({d['booster']}x boost next arena)" if d.get("booster") else ""
         lines.append(f"{i}. @{u}: {d['points']}{boost}")
     return "\n".join(lines)
 
@@ -101,10 +130,14 @@ def update_description(team_id, sorted_players):
 def process(key, config):
     print(f"\n{'='*50}\n🏟️  {config['label']}\n{'='*50}")
     data = load(key)
-    players = data["players"]
+    players = merge_duplicates(data["players"])
+    repaired = len(players) < len(data["players"])
+    if repaired:
+        shutil.copy(ranking_file(key), ranking_file(key) + ".bak")
+
     new = get_new_tournaments(config["team_id"], data.get("last_processed_tournament"))
 
-    if not new:
+    if not new and not repaired:
         print("  No new tournaments.")
         return False
 
@@ -120,23 +153,21 @@ def process(key, config):
 
         for entry in results:
             u, score = entry["username"], entry.get("score", 0)
-            if u not in players:
-                players[u] = {"points": 0, "booster": None}
-            b = players[u]["booster"]
+            player = find_player(players, u)
+            b = player["booster"]
             if b:
                 score = int(score * b)
                 print(f"    {u}: ×{b} = {score} pts")
             else:
                 print(f"    {u}: +{score} pts")
-            players[u]["points"] += score
+            player["points"] += score
 
         for u in players:
             players[u]["booster"] = None
         for i, entry in enumerate(results[:10]):
             u = entry["username"]
-            if u in players:
-                players[u]["booster"] = BOOSTER_LEVELS[i]
-                print(f"    🔥 {BOOSTER_LEVELS[i]}x → {u}")
+            find_player(players, u)["booster"] = BOOSTER_LEVELS[i]
+            print(f"    🔥 {BOOSTER_LEVELS[i]}x → {u}")
 
         data["last_processed_tournament"] = tid
         time.sleep(1)
@@ -160,8 +191,8 @@ def main():
     else:
         to_run = LEAGUES
 
-    any_changed = any(process(k, c) for k, c in to_run.items())
-    print("\n✅ All done!" if any_changed else "\n✅ Nothing to update.")
+    changed = [process(k, c) for k, c in to_run.items()]
+    print("\n✅ All done!" if any(changed) else "\n✅ Nothing to update.")
 
 
 if __name__ == "__main__":
