@@ -5,6 +5,9 @@ Liest ranking_<key>.json (gleiches Format wie update_ranking.py) und
 schreibt fuer jede Liga eine fertige .txt-Datei zum Copy-Paste in die
 Lichess-Team-Beschreibung.
 
+Doppelte Spieler (nur Gross-/Kleinschreibung verschieden) werden dabei
+zusammengefuehrt und in der JSON gespeichert (Backup: .bak).
+
 Usage:
     python print_rankings.py               # alle Ligen
     python print_rankings.py bullet        # nur eine Liga
@@ -12,6 +15,7 @@ Usage:
 
 import json
 import os
+import shutil
 import sys
 
 LEAGUES = {
@@ -28,6 +32,26 @@ TOP_N = 100
 
 def ranking_file(key):
     return f"ranking_{key}.json"
+
+
+def merge_duplicates(players):
+    """Fuehrt Namen zusammen, die sich nur in Gross-/Kleinschreibung unterscheiden."""
+    merged = {}  # kleingeschriebener Name -> (Anzeigename, Daten)
+
+    for name, d in players.items():
+        low = name.lower()
+        if low not in merged:
+            merged[low] = (name, d)
+            continue
+
+        old_name, old = merged[low]
+        print(f"🔗 Zusammengeführt: {old_name} {old} + {name} {d}")
+        booster = max(old.get("booster") or 0, d.get("booster") or 0) or None
+        merged[low] = (name, {**old, **d,
+                              "points": old["points"] + d["points"],
+                              "booster": booster})
+
+    return dict(merged.values())
 
 
 def build_ranking_section(sorted_players):
@@ -48,7 +72,16 @@ def process(key, label):
         data = json.load(f)
 
     players = data.get("players", {})
-    sorted_players = sorted(players.items(), key=lambda x: x[1]["points"], reverse=True)
+    merged = merge_duplicates(players)
+
+    if len(merged) < len(players):
+        shutil.copy(path, path + ".bak")
+        data["players"] = merged
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(data, f, indent=2, ensure_ascii=False)
+        print(f"✅ {path} repariert (Backup: {path}.bak)")
+
+    sorted_players = sorted(merged.items(), key=lambda x: x[1]["points"], reverse=True)
 
     text = build_ranking_section(sorted_players)
 
