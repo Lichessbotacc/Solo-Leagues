@@ -1,7 +1,7 @@
 1. @stambul65: 7725
 2. @DarkOnCrack: 2876
 3. @tomkruz88: 1345
-4. @Conrad_Gagnon: 1291
+4. @Conrad_GAGNON: 1311
 5. @dadada112: 1039
 6. @tunu2011: 1023
 7. @schwarzerrabe: 1023 (1.4x boost next arena)
@@ -41,9 +41,9 @@
 41. @Pavel_Kaplin: 147
 42. @Thendo: 146
 43. @Janislav2000: 146
-44. @handyacc: 139
-45. @test_acc123: 139
-46. @Entrenador3talentos: 137
+44. @Entrenador3Talentos: 146
+45. @handyacc: 139
+46. @test_acc123: 139
 47. @ispitanik: 136
 48. @Dinoweek: 131
 49. @Coup_de_Grace: 126 (1.5x boost next arena)
