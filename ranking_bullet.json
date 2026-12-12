@@ -1,9 +1,9 @@
 {
-  "last_processed_tournament": "4TXLcI5Q",
+  "last_processed_tournament": "viZWGgh5",
   "players": {
     "DarkOnCrack": {
       "points": 2705,
-      "booster": null
+      "booster": 1.9
     },
     "Chess_Training_2021": {
       "points": 1976,
@@ -23,7 +23,7 @@
     },
     "Conrad_GAGNON": {
       "points": 508,
-      "booster": 1.2
+      "booster": null
     },
     "UnHolYDuO": {
       "points": 490,
@@ -71,7 +71,7 @@
     },
     "Alcedo": {
       "points": 253,
-      "booster": null
+      "booster": 1.6
     },
     "Abd_el_wahab": {
       "points": 235,
@@ -107,7 +107,7 @@
     },
     "Agamveer_007": {
       "points": 132,
-      "booster": null
+      "booster": 1.7
     },
     "zooz-Zerk": {
       "points": 128,
@@ -119,7 +119,7 @@
     },
     "HypaBulletPlayer": {
       "points": 126,
-      "booster": 1.1
+      "booster": null
     },
     "phone-zerk": {
       "points": 123,
@@ -151,7 +151,7 @@
     },
     "WideSpookySpy": {
       "points": 115,
-      "booster": 1.9
+      "booster": null
     },
     "test_acc123": {
       "points": 113,
@@ -159,11 +159,11 @@
     },
     "king_of_zerk": {
       "points": 110,
-      "booster": 2.0
+      "booster": null
     },
     "IZerkYouLose": {
       "points": 109,
-      "booster": 1.7
+      "booster": null
     },
     "just_chess12": {
       "points": 105,
@@ -311,7 +311,7 @@
     },
     "AEQ": {
       "points": 51,
-      "booster": 1.6
+      "booster": null
     },
     "RWDHDK67": {
       "points": 50,
@@ -339,7 +339,7 @@
     },
     "MRCOLLEGE": {
       "points": 47,
-      "booster": 1.8
+      "booster": null
     },
     "SandaruDamsara": {
       "points": 46,
@@ -411,7 +411,7 @@
     },
     "BulletBunting": {
       "points": 36,
-      "booster": 1.5
+      "booster": null
     },
     "timothyemmanuel": {
       "points": 35,
@@ -471,7 +471,7 @@
     },
     "Muba_2012": {
       "points": 29,
-      "booster": 1.4
+      "booster": null
     },
     "Arjun-Saha6": {
       "points": 28,
@@ -495,7 +495,7 @@
     },
     "ITz_Dark": {
       "points": 28,
-      "booster": 1.3
+      "booster": null
     },
     "MarriJanani444": {
       "points": 27,
@@ -913,6 +913,10 @@
       "points": 6,
       "booster": null
     },
+    "escoubille": {
+      "points": 6,
+      "booster": 2.0
+    },
     "dunk-master": {
       "points": 5,
       "booster": null
@@ -994,10 +998,6 @@
       "booster": null
     },
     "foorth": {
-      "points": 4,
-      "booster": null
-    },
-    "escoubille": {
       "points": 4,
       "booster": null
     },
@@ -1440,6 +1440,10 @@
     "ElCiclonZapala25": {
       "points": 0,
       "booster": null
+    },
+    "THIS-USERNAME-IS-GOD": {
+      "points": 0,
+      "booster": 1.8
     }
   },
   "processed_tournaments": [

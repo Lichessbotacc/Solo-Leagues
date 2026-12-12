@@ -1,17 +1,17 @@
 {
-  "last_processed_tournament": "vTMP7L1J",
+  "last_processed_tournament": "fGykYldH",
   "players": {
     "stambul65": {
-      "points": 2460,
-      "booster": 1.7
+      "points": 2465,
+      "booster": 1.5
     },
     "Conrad_GAGNON": {
       "points": 746,
-      "booster": 1.8
+      "booster": null
     },
     "DarkOnCrack": {
       "points": 419,
-      "booster": null
+      "booster": 1.3
     },
     "Mayangnabila": {
       "points": 395,
@@ -27,7 +27,7 @@
     },
     "xdxdboxjaja": {
       "points": 302,
-      "booster": 2.0
+      "booster": null
     },
     "Sinus314159": {
       "points": 220,
@@ -43,7 +43,7 @@
     },
     "Evgeny86": {
       "points": 159,
-      "booster": 1.6
+      "booster": null
     },
     "cheetah6996": {
       "points": 158,
@@ -99,15 +99,15 @@
     },
     "matewasfate": {
       "points": 68,
-      "booster": 1.2
+      "booster": null
     },
     "Bleak_Mind_Emptiness": {
       "points": 68,
-      "booster": 1.9
+      "booster": null
     },
     "german11": {
       "points": 65,
-      "booster": 1.1
+      "booster": null
     },
     "Knightinthenight123": {
       "points": 64,
@@ -149,9 +149,17 @@
       "points": 39,
       "booster": null
     },
+    "bestttttt": {
+      "points": 34,
+      "booster": 1.8
+    },
     "Dev_of_YouTube": {
       "points": 32,
       "booster": null
+    },
+    "DUKE_101": {
+      "points": 32,
+      "booster": 2.0
     },
     "opg_huda": {
       "points": 30,
@@ -160,6 +168,10 @@
     "hameidi-moussa": {
       "points": 30,
       "booster": null
+    },
+    "letsplaywithgm": {
+      "points": 30,
+      "booster": 1.9
     },
     "tadeasek532": {
       "points": 28,
@@ -186,10 +198,6 @@
       "booster": null
     },
     "deadman3030": {
-      "points": 24,
-      "booster": null
-    },
-    "bestttttt": {
       "points": 24,
       "booster": null
     },
@@ -357,17 +365,13 @@
       "points": 12,
       "booster": null
     },
-    "letsplaywithgm": {
-      "points": 12,
-      "booster": null
-    },
     "Shaikshabir": {
       "points": 12,
       "booster": null
     },
     "BlueNinjago": {
       "points": 12,
-      "booster": 1.5
+      "booster": null
     },
     "timothyemmanuel": {
       "points": 11,
@@ -497,6 +501,10 @@
       "points": 7,
       "booster": null
     },
+    "AnilChess2025": {
+      "points": 7,
+      "booster": 1.7
+    },
     "LAFLAUTADORADA": {
       "points": 6,
       "booster": null
@@ -545,10 +553,6 @@
       "points": 6,
       "booster": null
     },
-    "DUKE_101": {
-      "points": 6,
-      "booster": null
-    },
     "Smememe": {
       "points": 6,
       "booster": null
@@ -563,7 +567,7 @@
     },
     "masmur": {
       "points": 6,
-      "booster": 1.4
+      "booster": null
     },
     "longsonicc": {
       "points": 5,
@@ -691,7 +695,11 @@
     },
     "Aoita": {
       "points": 4,
-      "booster": 1.3
+      "booster": null
+    },
+    "Aegypter": {
+      "points": 4,
+      "booster": 1.6
     },
     "OneOfTheWorldsBest": {
       "points": 3,
@@ -929,10 +937,6 @@
       "points": 2,
       "booster": null
     },
-    "AnilChess2025": {
-      "points": 2,
-      "booster": null
-    },
     "NOELIAP11": {
       "points": 1,
       "booster": null
@@ -968,6 +972,10 @@
     "yashgawas2016": {
       "points": 1,
       "booster": null
+    },
+    "Nasim3": {
+      "points": 1,
+      "booster": 1.4
     },
     "ritugreat123": {
       "points": 0,
@@ -1158,10 +1166,6 @@
       "booster": null
     },
     "Ugadi31926": {
-      "points": 0,
-      "booster": null
-    },
-    "RookySahib": {
       "points": 0,
       "booster": null
     },
@@ -1377,15 +1381,35 @@
       "points": 0,
       "booster": null
     },
-    "Nasim3": {
-      "points": 0,
-      "booster": null
-    },
     "Ireliaiconoclast": {
       "points": 0,
       "booster": null
     },
     "Misy7": {
+      "points": 0,
+      "booster": null
+    },
+    "aLr2012": {
+      "points": 0,
+      "booster": 1.2
+    },
+    "joygeo": {
+      "points": 0,
+      "booster": 1.1
+    },
+    "Rookysahib": {
+      "points": 0,
+      "booster": null
+    },
+    "DenizErismis17": {
+      "points": 0,
+      "booster": null
+    },
+    "Sidhk123": {
+      "points": 0,
+      "booster": null
+    },
+    "EzraE67": {
       "points": 0,
       "booster": null
     }
