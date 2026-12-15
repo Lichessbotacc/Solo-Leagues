@@ -1,12 +1,12 @@
 {
-  "last_processed_tournament": "EMegxplu",
+  "last_processed_tournament": "azmLcaId",
   "players": {
     "stambul65": {
-      "points": 7826,
+      "points": 7879,
       "booster": 1.9
     },
     "DarkOnCrack": {
-      "points": 2876,
+      "points": 2884,
       "booster": null
     },
     "tomkruz88": {
@@ -18,24 +18,28 @@
       "booster": null
     },
     "dadada112": {
-      "points": 1091,
+      "points": 1126,
       "booster": 1.6
     },
     "schwarzerrabe": {
-      "points": 1088,
-      "booster": 1.8
+      "points": 1102,
+      "booster": null
     },
     "tunu2011": {
-      "points": 1023,
-      "booster": null
+      "points": 1034,
+      "booster": 1.1
     },
     "manyathela2250": {
-      "points": 951,
-      "booster": null
+      "points": 972,
+      "booster": 1.5
     },
     "kubak5": {
       "points": 829,
       "booster": null
+    },
+    "Scarfire": {
+      "points": 561,
+      "booster": 1.8
     },
     "LOST_IN_FUTURE": {
       "points": 543,
@@ -43,10 +47,6 @@
     },
     "mang0sunr1s3": {
       "points": 540,
-      "booster": null
-    },
-    "Scarfire": {
-      "points": 536,
       "booster": null
     },
     "agrzelak": {
@@ -91,7 +91,7 @@
     },
     "german11": {
       "points": 299,
-      "booster": 1.1
+      "booster": null
     },
     "JancoGj": {
       "points": 282,
@@ -137,6 +137,14 @@
       "points": 184,
       "booster": null
     },
+    "Coup_de_Grace": {
+      "points": 179,
+      "booster": 1.7
+    },
+    "DutchDestroyer1989": {
+      "points": 178,
+      "booster": 2.0
+    },
     "lAnzorKablahovl": {
       "points": 177,
       "booster": null
@@ -161,8 +169,8 @@
       "points": 163,
       "booster": null
     },
-    "Coup_de_Grace": {
-      "points": 157,
+    "test_acc123": {
+      "points": 153,
       "booster": null
     },
     "Pavel_Kaplin": {
@@ -180,10 +188,6 @@
     "Entrenador3Talentos": {
       "points": 146,
       "booster": null
-    },
-    "test_acc123": {
-      "points": 143,
-      "booster": 1.3
     },
     "handyacc": {
       "points": 139,
@@ -220,10 +224,6 @@
     "Pavel15A": {
       "points": 111,
       "booster": null
-    },
-    "DutchDestroyer1989": {
-      "points": 108,
-      "booster": 2.0
     },
     "MuhammadElNady55555": {
       "points": 104,
@@ -291,7 +291,7 @@
     },
     "Andi0412": {
       "points": 82,
-      "booster": 1.4
+      "booster": null
     },
     "e4_und_ich_colabier": {
       "points": 80,
@@ -709,6 +709,10 @@
       "points": 30,
       "booster": null
     },
+    "Omarkobe": {
+      "points": 30,
+      "booster": null
+    },
     "koreshok73": {
       "points": 29,
       "booster": null
@@ -722,6 +726,10 @@
       "booster": null
     },
     "Skysparks": {
+      "points": 29,
+      "booster": null
+    },
+    "mfarraj": {
       "points": 29,
       "booster": null
     },
@@ -760,14 +768,6 @@
     "bangipul": {
       "points": 27,
       "booster": null
-    },
-    "mfarraj": {
-      "points": 27,
-      "booster": null
-    },
-    "Omarkobe": {
-      "points": 27,
-      "booster": 1.7
     },
     "Ahmet2024": {
       "points": 26,
@@ -953,6 +953,10 @@
       "points": 20,
       "booster": null
     },
+    "Gerard0705": {
+      "points": 20,
+      "booster": 1.4
+    },
     "TheoSpieler": {
       "points": 19,
       "booster": null
@@ -1010,6 +1014,10 @@
       "booster": null
     },
     "Dwij-2018": {
+      "points": 18,
+      "booster": null
+    },
+    "KYRBO_Poyo77": {
       "points": 18,
       "booster": null
     },
@@ -1093,6 +1101,10 @@
       "points": 16,
       "booster": null
     },
+    "Anatolykarpov67": {
+      "points": 16,
+      "booster": 1.3
+    },
     "ForeverInTranquility": {
       "points": 15,
       "booster": null
@@ -1148,6 +1160,10 @@
     "Craig-Maurice": {
       "points": 14,
       "booster": null
+    },
+    "NISHANTHISHIM": {
+      "points": 14,
+      "booster": 1.2
     },
     "Montagem67": {
       "points": 13,
@@ -1413,7 +1429,7 @@
       "points": 9,
       "booster": null
     },
-    "KYRBO_Poyo77": {
+    "papase": {
       "points": 9,
       "booster": null
     },
@@ -1489,6 +1505,10 @@
       "points": 8,
       "booster": null
     },
+    "Mosed1": {
+      "points": 8,
+      "booster": null
+    },
     "Sinnery2025": {
       "points": 7,
       "booster": null
@@ -1539,7 +1559,7 @@
     },
     "Thabang-Nate": {
       "points": 7,
-      "booster": 1.2
+      "booster": null
     },
     "laris116": {
       "points": 6,
@@ -1639,7 +1659,15 @@
     },
     "Mursik1000": {
       "points": 6,
-      "booster": 1.5
+      "booster": null
+    },
+    "Drewsel": {
+      "points": 6,
+      "booster": null
+    },
+    "PostMortemSchach": {
+      "points": 6,
+      "booster": null
     },
     "BOTmraquari41": {
       "points": 5,
@@ -1849,19 +1877,7 @@
       "points": 4,
       "booster": null
     },
-    "Drewsel": {
-      "points": 4,
-      "booster": null
-    },
-    "Mosed1": {
-      "points": 4,
-      "booster": null
-    },
     "Najdorfk55": {
-      "points": 4,
-      "booster": null
-    },
-    "PostMortemSchach": {
       "points": 4,
       "booster": null
     },
@@ -1870,6 +1886,10 @@
       "booster": null
     },
     "elgazar100": {
+      "points": 4,
+      "booster": null
+    },
+    "SummerThereof": {
       "points": 4,
       "booster": null
     },
@@ -2010,6 +2030,10 @@
       "booster": null
     },
     "joygeo": {
+      "points": 3,
+      "booster": null
+    },
+    "piotr02": {
       "points": 3,
       "booster": null
     },
@@ -2257,10 +2281,6 @@
       "points": 2,
       "booster": null
     },
-    "Gerard0705": {
-      "points": 2,
-      "booster": null
-    },
     "mw_30": {
       "points": 2,
       "booster": null
@@ -2278,6 +2298,14 @@
       "booster": null
     },
     "Lu2013": {
+      "points": 2,
+      "booster": null
+    },
+    "Tunquelen": {
+      "points": 2,
+      "booster": null
+    },
+    "darteuh": {
       "points": 2,
       "booster": null
     },
@@ -2577,10 +2605,6 @@
       "points": 0,
       "booster": null
     },
-    "Tunquelen": {
-      "points": 0,
-      "booster": null
-    },
     "Tigranpp": {
       "points": 0,
       "booster": null
@@ -2654,6 +2678,10 @@
       "booster": null
     },
     "theomajechecs": {
+      "points": 0,
+      "booster": null
+    },
+    "FootyAddict": {
       "points": 0,
       "booster": null
     }
