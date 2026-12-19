@@ -1,21 +1,21 @@
-1. @DarkOnCrack: 2705 (1.9x boost next arena)
+1. @DarkOnCrack: 2705 (1.5x boost next arena)
 2. @Chess_Training_2021: 1976
 3. @Nephili: 874
 4. @Alex-31: 611
 5. @Nuemop: 571
-6. @Conrad_GAGNON: 508
+6. @Conrad_GAGNON: 508 (1.1x boost next arena)
 7. @UnHolYDuO: 490
 8. @Helokid: 476
 9. @tomkruz88: 467
-10. @jet88: 393
-11. @bestttttt: 342
+10. @jet88: 393 (1.4x boost next arena)
+11. @bestttttt: 344 (1.7x boost next arena)
 12. @minipekka1: 337
 13. @VariantsMain: 334
 14. @Justinsenpai: 318
 15. @Shivansh-Chess-Force: 300
 16. @manyathela2250: 281
 17. @BharatBhushanVerma: 264
-18. @Alcedo: 253 (1.6x boost next arena)
+18. @Alcedo: 256 (1.6x boost next arena)
 19. @Abd_el_wahab: 235
 20. @rj08: 225
 21. @VVIPVIBES: 214
@@ -24,7 +24,7 @@
 24. @ElBasmgy: 181
 25. @Esen-Zerk: 148
 26. @mike-bear: 132
-27. @Agamveer_007: 132 (1.7x boost next arena)
+27. @Agamveer_007: 132
 28. @zooz-Zerk: 128
 29. @artoftheblade: 127
 30. @HypaBulletPlayer: 126
@@ -68,8 +68,8 @@
 68. @LeawesZerk: 65
 69. @Goku_black419: 62
 70. @ioannis_nikolaidis: 61
-71. @abhigyan_a_b: 59
-72. @leolo: 58
+71. @leolo: 60 (1.9x boost next arena)
+72. @abhigyan_a_b: 59
 73. @Ezrg94: 58
 74. @CorporateHandshake: 57
 75. @FlorHawryluk: 56

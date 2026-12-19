@@ -1,9 +1,9 @@
 {
-  "last_processed_tournament": "viZWGgh5",
+  "last_processed_tournament": "SDlcXBj7",
   "players": {
     "DarkOnCrack": {
       "points": 2705,
-      "booster": 1.9
+      "booster": 1.5
     },
     "Chess_Training_2021": {
       "points": 1976,
@@ -23,7 +23,7 @@
     },
     "Conrad_GAGNON": {
       "points": 508,
-      "booster": null
+      "booster": 1.1
     },
     "UnHolYDuO": {
       "points": 490,
@@ -39,11 +39,11 @@
     },
     "jet88": {
       "points": 393,
-      "booster": null
+      "booster": 1.4
     },
     "bestttttt": {
-      "points": 342,
-      "booster": null
+      "points": 344,
+      "booster": 1.7
     },
     "minipekka1": {
       "points": 337,
@@ -70,7 +70,7 @@
       "booster": null
     },
     "Alcedo": {
-      "points": 253,
+      "points": 256,
       "booster": 1.6
     },
     "Abd_el_wahab": {
@@ -107,7 +107,7 @@
     },
     "Agamveer_007": {
       "points": 132,
-      "booster": 1.7
+      "booster": null
     },
     "zooz-Zerk": {
       "points": 128,
@@ -281,12 +281,12 @@
       "points": 61,
       "booster": null
     },
+    "leolo": {
+      "points": 60,
+      "booster": 1.9
+    },
     "abhigyan_a_b": {
       "points": 59,
-      "booster": null
-    },
-    "leolo": {
-      "points": 58,
       "booster": null
     },
     "Ezrg94": {
@@ -469,6 +469,10 @@
       "points": 30,
       "booster": null
     },
+    "ITz_Dark": {
+      "points": 30,
+      "booster": 2.0
+    },
     "Muba_2012": {
       "points": 29,
       "booster": null
@@ -490,10 +494,6 @@
       "booster": null
     },
     "ComeToBaba1": {
-      "points": 28,
-      "booster": null
-    },
-    "ITz_Dark": {
       "points": 28,
       "booster": null
     },
@@ -915,7 +915,7 @@
     },
     "escoubille": {
       "points": 6,
-      "booster": 2.0
+      "booster": null
     },
     "dunk-master": {
       "points": 5,
@@ -1203,7 +1203,7 @@
     },
     "kratos82": {
       "points": 2,
-      "booster": null
+      "booster": 1.2
     },
     "Zoroek": {
       "points": 2,
@@ -1224,6 +1224,10 @@
     "Dwij-2018": {
       "points": 2,
       "booster": null
+    },
+    "hufe": {
+      "points": 2,
+      "booster": 1.8
     },
     "JamesJB2017": {
       "points": 0,
@@ -1443,7 +1447,15 @@
     },
     "THIS-USERNAME-IS-GOD": {
       "points": 0,
-      "booster": 1.8
+      "booster": null
+    },
+    "TAVARATRA": {
+      "points": 0,
+      "booster": 1.3
+    },
+    "Bilal612018": {
+      "points": 0,
+      "booster": null
     }
   },
   "processed_tournaments": [

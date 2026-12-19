@@ -1,13 +1,13 @@
-1. @stambul65: 7879 (1.9x boost next arena)
-2. @DarkOnCrack: 2884
+1. @stambul65: 7886 (1.6x boost next arena)
+2. @DarkOnCrack: 2884 (1.3x boost next arena)
 3. @tomkruz88: 1345
 4. @Conrad_GAGNON: 1311
-5. @dadada112: 1126 (1.6x boost next arena)
+5. @dadada112: 1146 (1.8x boost next arena)
 6. @schwarzerrabe: 1102
-7. @tunu2011: 1034 (1.1x boost next arena)
-8. @manyathela2250: 972 (1.5x boost next arena)
+7. @tunu2011: 1034
+8. @manyathela2250: 972
 9. @kubak5: 829
-10. @Scarfire: 561 (1.8x boost next arena)
+10. @Scarfire: 568 (1.5x boost next arena)
 11. @LOST_IN_FUTURE: 543
 12. @mang0sunr1s3: 540
 13. @agrzelak: 400
@@ -28,12 +28,12 @@
 28. @sheun: 244
 29. @Paul_Rieger: 237
 30. @HUB18: 228
-31. @babybird1963: 206
-32. @Pro_OTB: 204
-33. @DRUHA12: 190
-34. @Checkmate_Drifters: 184
-35. @Coup_de_Grace: 179 (1.7x boost next arena)
-36. @DutchDestroyer1989: 178 (2.0x boost next arena)
+31. @DutchDestroyer1989: 220 (2.0x boost next arena)
+32. @Coup_de_Grace: 209 (1.9x boost next arena)
+33. @babybird1963: 206
+34. @Pro_OTB: 204
+35. @DRUHA12: 190
+36. @Checkmate_Drifters: 184
 37. @lAnzorKablahovl: 177
 38. @Erickvis93: 171
 39. @TheRuleBreaker122: 167
