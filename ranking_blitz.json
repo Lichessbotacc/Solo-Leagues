@@ -1,13 +1,13 @@
 {
-  "last_processed_tournament": "xyu6jsAZ",
+  "last_processed_tournament": "ZlIBZb4Z",
   "players": {
     "stambul65": {
-      "points": 7886,
+      "points": 7913,
       "booster": 1.6
     },
     "DarkOnCrack": {
       "points": 2884,
-      "booster": 1.3
+      "booster": null
     },
     "tomkruz88": {
       "points": 1345,
@@ -18,28 +18,28 @@
       "booster": null
     },
     "dadada112": {
-      "points": 1146,
-      "booster": 1.8
+      "points": 1156,
+      "booster": null
     },
     "schwarzerrabe": {
-      "points": 1102,
-      "booster": null
+      "points": 1114,
+      "booster": 1.3
     },
     "tunu2011": {
-      "points": 1034,
-      "booster": null
+      "points": 1080,
+      "booster": 1.9
     },
     "manyathela2250": {
-      "points": 972,
-      "booster": null
+      "points": 988,
+      "booster": 1.5
     },
     "kubak5": {
       "points": 829,
       "booster": null
     },
     "Scarfire": {
-      "points": 568,
-      "booster": 1.5
+      "points": 611,
+      "booster": 1.8
     },
     "LOST_IN_FUTURE": {
       "points": 543,
@@ -80,6 +80,10 @@
     "krishmar2016": {
       "points": 330,
       "booster": null
+    },
+    "Coup_de_Grace": {
+      "points": 324,
+      "booster": 2.0
     },
     "Ochesage": {
       "points": 315,
@@ -123,11 +127,7 @@
     },
     "DutchDestroyer1989": {
       "points": 220,
-      "booster": 2.0
-    },
-    "Coup_de_Grace": {
-      "points": 209,
-      "booster": 1.9
+      "booster": null
     },
     "babybird1963": {
       "points": 206,
@@ -617,6 +617,10 @@
       "points": 34,
       "booster": null
     },
+    "Knightinthenight123": {
+      "points": 34,
+      "booster": null
+    },
     "shailesh777": {
       "points": 33,
       "booster": null
@@ -705,10 +709,6 @@
       "points": 30,
       "booster": null
     },
-    "Knightinthenight123": {
-      "points": 30,
-      "booster": null
-    },
     "Omarkobe": {
       "points": 30,
       "booster": null
@@ -789,6 +789,10 @@
       "points": 26,
       "booster": null
     },
+    "KarllVas": {
+      "points": 26,
+      "booster": 1.7
+    },
     "Turris66": {
       "points": 25,
       "booster": null
@@ -819,7 +823,7 @@
     },
     "Martin_Juen": {
       "points": 25,
-      "booster": 1.7
+      "booster": null
     },
     "THE_BEST_001": {
       "points": 24,
@@ -960,6 +964,10 @@
     "Gerard0705": {
       "points": 20,
       "booster": null
+    },
+    "Salvador_13": {
+      "points": 20,
+      "booster": 1.1
     },
     "TheoSpieler": {
       "points": 19,
@@ -1205,6 +1213,10 @@
       "points": 13,
       "booster": null
     },
+    "Keletso444": {
+      "points": 13,
+      "booster": 1.4
+    },
     "quesitomaster123": {
       "points": 12,
       "booster": null
@@ -1234,10 +1246,6 @@
       "booster": null
     },
     "Just_arlesThings": {
-      "points": 12,
-      "booster": null
-    },
-    "Salvador_13": {
       "points": 12,
       "booster": null
     },
@@ -1432,6 +1440,10 @@
     "papase": {
       "points": 9,
       "booster": null
+    },
+    "Fareed_Ibrahim1": {
+      "points": 9,
+      "booster": 1.2
     },
     "Elya-Must": {
       "points": 8,
@@ -1669,6 +1681,10 @@
       "points": 6,
       "booster": null
     },
+    "Mohammad_mahrad": {
+      "points": 6,
+      "booster": null
+    },
     "BOTmraquari41": {
       "points": 5,
       "booster": null
@@ -1870,10 +1886,6 @@
       "booster": null
     },
     "hiholo": {
-      "points": 4,
-      "booster": null
-    },
-    "Mohammad_mahrad": {
       "points": 4,
       "booster": null
     },
@@ -2309,6 +2321,10 @@
       "points": 2,
       "booster": null
     },
+    "Sam970": {
+      "points": 2,
+      "booster": null
+    },
     "ISHAN1603": {
       "points": 1,
       "booster": null
@@ -2347,7 +2363,7 @@
     },
     "WinterQueenX": {
       "points": 1,
-      "booster": 1.4
+      "booster": null
     },
     "Chesika": {
       "points": 0,
@@ -2635,7 +2651,7 @@
     },
     "OddSmilingOwl": {
       "points": 0,
-      "booster": 1.2
+      "booster": null
     },
     "LUISANGELSALGADO2": {
       "points": 0,
@@ -2659,7 +2675,7 @@
     },
     "amilar": {
       "points": 0,
-      "booster": 1.1
+      "booster": null
     },
     "Dan_Iyar": {
       "points": 0,
@@ -2690,6 +2706,22 @@
       "booster": null
     },
     "DUKE_101": {
+      "points": 0,
+      "booster": null
+    },
+    "Aytin61": {
+      "points": 0,
+      "booster": null
+    },
+    "CandiateMaster2048": {
+      "points": 0,
+      "booster": null
+    },
+    "Terrorizer_546": {
+      "points": 0,
+      "booster": null
+    },
+    "alperenP17": {
       "points": 0,
       "booster": null
     }
