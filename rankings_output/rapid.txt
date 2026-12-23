@@ -1,12 +1,12 @@
 1. @stambul65: 2465
 2. @Conrad_GAGNON: 746
-3. @DarkOnCrack: 421 (1.7x boost next arena)
+3. @DarkOnCrack: 424 (1.5x boost next arena)
 4. @Mayangnabila: 395
 5. @Nephili: 357
 6. @tomkruz88: 331
 7. @xdxdboxjaja: 302
 8. @Sinus314159: 220
-9. @Ozgur3838: 192 (2.0x boost next arena)
+9. @Ozgur3838: 196
 10. @kubak5: 162
 11. @Evgeny86: 159
 12. @cheetah6996: 158
@@ -21,21 +21,21 @@
 21. @babybird1963: 92
 22. @yonssw54269000: 81
 23. @manyathela2250: 78
-24. @Ochesage: 75
-25. @matewasfate: 68
-26. @Bleak_Mind_Emptiness: 68
-27. @german11: 67 (1.3x boost next arena)
-28. @Knightinthenight123: 64
+24. @Knightinthenight123: 76 (2.0x boost next arena)
+25. @Ochesage: 75
+26. @matewasfate: 68
+27. @Bleak_Mind_Emptiness: 68
+28. @german11: 67
 29. @abdulghaffar77: 63
 30. @urko66: 62
 31. @MEGA_KOT: 58
 32. @mang0sunr1s3: 50
 33. @DAW8718: 46
 34. @Slightly_Under_2800: 43
-35. @mfarraj: 40
-36. @jonachess2015: 40 (1.1x boost next arena)
-37. @okoh11122233: 39
-38. @letsplaywithgm: 37 (1.9x boost next arena)
+35. @letsplaywithgm: 42 (1.6x boost next arena)
+36. @mfarraj: 40
+37. @jonachess2015: 40
+38. @okoh11122233: 39
 39. @bestttttt: 34
 40. @Dev_of_YouTube: 32
 41. @DUKE_101: 32
@@ -48,11 +48,11 @@
 48. @paddy001: 25
 49. @farwan55: 24
 50. @deadman3030: 24
-51. @TGBrain: 23
-52. @juancool: 22
-53. @ispitanik: 22
-54. @StefanMasch: 22
-55. @healLan: 22
+51. @healLan: 24 (1.4x boost next arena)
+52. @TGBrain: 23
+53. @juancool: 22
+54. @ispitanik: 22
+55. @StefanMasch: 22
 56. @Dede_Suriyana: 21
 57. @noEcUI: 21
 58. @serifce: 21
@@ -79,22 +79,22 @@
 79. @Mikijon: 16
 80. @Yeab_Mengistu: 16
 81. @rushi47: 16
-82. @Jadonthomas: 15 (1.6x boost next arena)
-83. @krishmar2016: 14
-84. @yongzhengwang: 13
-85. @Pejton_bt: 13
-86. @xszxy: 13
-87. @TGY2026: 12
-88. @Bionic-Alpha: 12
-89. @crazy_guy12: 12
-90. @Erickvis93: 12
-91. @Mthokozisi_Magagula: 12
-92. @Shaikshabir: 12
-93. @BlueNinjago: 12
-94. @timothyemmanuel: 11
-95. @sheun: 11
-96. @chessrocker2: 11
-97. @UnHolYDuO: 11
-98. @TheNetheriteTrident: 11
-99. @mev_rickzw: 11
-100. @KLaSter2024: 11
+82. @Jadonthomas: 15
+83. @Nasim3: 15 (1.8x boost next arena)
+84. @krishmar2016: 14
+85. @yongzhengwang: 13
+86. @Pejton_bt: 13
+87. @xszxy: 13
+88. @Aegypter: 13 (1.9x boost next arena)
+89. @TGY2026: 12
+90. @Bionic-Alpha: 12
+91. @crazy_guy12: 12
+92. @Erickvis93: 12
+93. @Mthokozisi_Magagula: 12
+94. @Shaikshabir: 12
+95. @BlueNinjago: 12
+96. @timothyemmanuel: 11
+97. @sheun: 11
+98. @chessrocker2: 11
+99. @UnHolYDuO: 11
+100. @TheNetheriteTrident: 11
