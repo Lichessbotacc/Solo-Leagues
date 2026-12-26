@@ -1,12 +1,12 @@
 1. @stambul65: 2465
-2. @Conrad_GAGNON: 746
-3. @DarkOnCrack: 424 (1.5x boost next arena)
+2. @Conrad_GAGNON: 754 (2.0x boost next arena)
+3. @DarkOnCrack: 427 (1.5x boost next arena)
 4. @Mayangnabila: 395
 5. @Nephili: 357
 6. @tomkruz88: 331
 7. @xdxdboxjaja: 302
 8. @Sinus314159: 220
-9. @Ozgur3838: 196
+9. @Ozgur3838: 202 (1.9x boost next arena)
 10. @kubak5: 162
 11. @Evgeny86: 159
 12. @cheetah6996: 158
@@ -21,19 +21,19 @@
 21. @babybird1963: 92
 22. @yonssw54269000: 81
 23. @manyathela2250: 78
-24. @Knightinthenight123: 76 (2.0x boost next arena)
+24. @Knightinthenight123: 76
 25. @Ochesage: 75
-26. @matewasfate: 68
-27. @Bleak_Mind_Emptiness: 68
-28. @german11: 67
+26. @german11: 70 (1.7x boost next arena)
+27. @matewasfate: 68
+28. @Bleak_Mind_Emptiness: 68
 29. @abdulghaffar77: 63
 30. @urko66: 62
 31. @MEGA_KOT: 58
 32. @mang0sunr1s3: 50
 33. @DAW8718: 46
-34. @Slightly_Under_2800: 43
-35. @letsplaywithgm: 42 (1.6x boost next arena)
-36. @mfarraj: 40
+34. @mfarraj: 44 (1.8x boost next arena)
+35. @Slightly_Under_2800: 43
+36. @letsplaywithgm: 42
 37. @jonachess2015: 40
 38. @okoh11122233: 39
 39. @bestttttt: 34
@@ -48,7 +48,7 @@
 48. @paddy001: 25
 49. @farwan55: 24
 50. @deadman3030: 24
-51. @healLan: 24 (1.4x boost next arena)
+51. @healLan: 24
 52. @TGBrain: 23
 53. @juancool: 22
 54. @ispitanik: 22
@@ -71,21 +71,21 @@
 71. @thedecentchescuber: 18
 72. @booktrunk: 18
 73. @Senadamidzic: 18
-74. @O99_KTLC: 17
-75. @icardi209: 17
-76. @caldillo: 17
-77. @souheel_twaish: 17
-78. @cocoro2: 16
-79. @Mikijon: 16
-80. @Yeab_Mengistu: 16
-81. @rushi47: 16
-82. @Jadonthomas: 15
-83. @Nasim3: 15 (1.8x boost next arena)
+74. @Nasim3: 18 (1.3x boost next arena)
+75. @O99_KTLC: 17
+76. @icardi209: 17
+77. @caldillo: 17
+78. @souheel_twaish: 17
+79. @cocoro2: 16
+80. @Mikijon: 16
+81. @Yeab_Mengistu: 16
+82. @rushi47: 16
+83. @Jadonthomas: 15
 84. @krishmar2016: 14
 85. @yongzhengwang: 13
 86. @Pejton_bt: 13
 87. @xszxy: 13
-88. @Aegypter: 13 (1.9x boost next arena)
+88. @Aegypter: 13
 89. @TGY2026: 12
 90. @Bionic-Alpha: 12
 91. @crazy_guy12: 12
