@@ -1,9 +1,9 @@
 {
-  "last_processed_tournament": "SDlcXBj7",
+  "last_processed_tournament": "9fFWZ7xj",
   "players": {
     "DarkOnCrack": {
       "points": 2705,
-      "booster": 1.5
+      "booster": null
     },
     "Chess_Training_2021": {
       "points": 1976,
@@ -23,7 +23,7 @@
     },
     "Conrad_GAGNON": {
       "points": 508,
-      "booster": 1.1
+      "booster": null
     },
     "UnHolYDuO": {
       "points": 490,
@@ -37,13 +37,13 @@
       "points": 467,
       "booster": null
     },
+    "bestttttt": {
+      "points": 417,
+      "booster": 1.9
+    },
     "jet88": {
       "points": 393,
-      "booster": 1.4
-    },
-    "bestttttt": {
-      "points": 344,
-      "booster": 1.7
+      "booster": null
     },
     "minipekka1": {
       "points": 337,
@@ -53,6 +53,10 @@
       "points": 334,
       "booster": null
     },
+    "manyathela2250": {
+      "points": 323,
+      "booster": 1.8
+    },
     "Justinsenpai": {
       "points": 318,
       "booster": null
@@ -61,17 +65,13 @@
       "points": 300,
       "booster": null
     },
-    "manyathela2250": {
-      "points": 281,
+    "Alcedo": {
+      "points": 265,
       "booster": null
     },
     "BharatBhushanVerma": {
       "points": 264,
       "booster": null
-    },
-    "Alcedo": {
-      "points": 256,
-      "booster": 1.6
     },
     "Abd_el_wahab": {
       "points": 235,
@@ -81,11 +81,11 @@
       "points": 225,
       "booster": null
     },
-    "VVIPVIBES": {
-      "points": 214,
+    "affections": {
+      "points": 224,
       "booster": null
     },
-    "affections": {
+    "VVIPVIBES": {
       "points": 214,
       "booster": null
     },
@@ -100,6 +100,10 @@
     "Esen-Zerk": {
       "points": 148,
       "booster": null
+    },
+    "test_acc123": {
+      "points": 139,
+      "booster": 1.2
     },
     "mike-bear": {
       "points": 132,
@@ -151,10 +155,6 @@
     },
     "WideSpookySpy": {
       "points": 115,
-      "booster": null
-    },
-    "test_acc123": {
-      "points": 113,
       "booster": null
     },
     "king_of_zerk": {
@@ -273,6 +273,10 @@
       "points": 65,
       "booster": null
     },
+    "Coup_de_Grace": {
+      "points": 64,
+      "booster": 2.0
+    },
     "Goku_black419": {
       "points": 62,
       "booster": null
@@ -283,7 +287,7 @@
     },
     "leolo": {
       "points": 60,
-      "booster": 1.9
+      "booster": null
     },
     "abhigyan_a_b": {
       "points": 59,
@@ -393,9 +397,21 @@
       "points": 38,
       "booster": null
     },
+    "martensplug": {
+      "points": 38,
+      "booster": 1.7
+    },
+    "Mangava": {
+      "points": 38,
+      "booster": 1.6
+    },
     "XxxMEGATRONxxX": {
       "points": 37,
       "booster": null
+    },
+    "TAVARATRA": {
+      "points": 37,
+      "booster": 1.3
     },
     "CANCINARTUCEL": {
       "points": 36,
@@ -471,11 +487,19 @@
     },
     "ITz_Dark": {
       "points": 30,
-      "booster": 2.0
+      "booster": null
+    },
+    "Brainy29": {
+      "points": 30,
+      "booster": 1.5
     },
     "Muba_2012": {
       "points": 29,
       "booster": null
+    },
+    "Damir_10_05": {
+      "points": 29,
+      "booster": 1.4
     },
     "Arjun-Saha6": {
       "points": 28,
@@ -561,11 +585,19 @@
       "points": 22,
       "booster": null
     },
+    "Cable2010": {
+      "points": 22,
+      "booster": 1.1
+    },
     "Ficheal": {
       "points": 21,
       "booster": null
     },
     "Ivandiazmiranda": {
+      "points": 21,
+      "booster": null
+    },
+    "daoquanghuy03": {
       "points": 21,
       "booster": null
     },
@@ -578,6 +610,10 @@
       "booster": null
     },
     "kollen8": {
+      "points": 20,
+      "booster": null
+    },
+    "babybird1963": {
       "points": 20,
       "booster": null
     },
@@ -610,6 +646,10 @@
       "booster": null
     },
     "Vishvajeet": {
+      "points": 18,
+      "booster": null
+    },
+    "Chesscat_com": {
       "points": 18,
       "booster": null
     },
@@ -773,11 +813,19 @@
       "points": 10,
       "booster": null
     },
+    "Erikmateusmanuel": {
+      "points": 10,
+      "booster": null
+    },
     "vwz": {
       "points": 9,
       "booster": null
     },
     "vasudev9": {
+      "points": 9,
+      "booster": null
+    },
+    "SimonMatejka2": {
       "points": 9,
       "booster": null
     },
@@ -917,6 +965,18 @@
       "points": 6,
       "booster": null
     },
+    "superlightning": {
+      "points": 6,
+      "booster": null
+    },
+    "Undertakerm": {
+      "points": 6,
+      "booster": null
+    },
+    "tru_la_la": {
+      "points": 6,
+      "booster": null
+    },
     "dunk-master": {
       "points": 5,
       "booster": null
@@ -969,10 +1029,6 @@
       "points": 4,
       "booster": null
     },
-    "babybird1963": {
-      "points": 4,
-      "booster": null
-    },
     "t555triplenickel": {
       "points": 4,
       "booster": null
@@ -998,6 +1054,14 @@
       "booster": null
     },
     "foorth": {
+      "points": 4,
+      "booster": null
+    },
+    "Sah2calebb": {
+      "points": 4,
+      "booster": null
+    },
+    "incognito1229": {
       "points": 4,
       "booster": null
     },
@@ -1203,7 +1267,7 @@
     },
     "kratos82": {
       "points": 2,
-      "booster": 1.2
+      "booster": null
     },
     "Zoroek": {
       "points": 2,
@@ -1227,7 +1291,23 @@
     },
     "hufe": {
       "points": 2,
-      "booster": 1.8
+      "booster": null
+    },
+    "eymenikra-1": {
+      "points": 2,
+      "booster": null
+    },
+    "parmida26": {
+      "points": 2,
+      "booster": null
+    },
+    "Omarkobe": {
+      "points": 2,
+      "booster": null
+    },
+    "ojaschessmaxperf1407": {
+      "points": 2,
+      "booster": null
     },
     "JamesJB2017": {
       "points": 0,
@@ -1409,10 +1489,6 @@
       "points": 0,
       "booster": null
     },
-    "Erikmateusmanuel": {
-      "points": 0,
-      "booster": null
-    },
     "DARSHAN19": {
       "points": 0,
       "booster": null
@@ -1449,11 +1525,23 @@
       "points": 0,
       "booster": null
     },
-    "TAVARATRA": {
-      "points": 0,
-      "booster": 1.3
-    },
     "Bilal612018": {
+      "points": 0,
+      "booster": null
+    },
+    "FortWilliam": {
+      "points": 0,
+      "booster": null
+    },
+    "BLACK_KING894": {
+      "points": 0,
+      "booster": null
+    },
+    "jhaaaryav15": {
+      "points": 0,
+      "booster": null
+    },
+    "and123r_8": {
       "points": 0,
       "booster": null
     }
