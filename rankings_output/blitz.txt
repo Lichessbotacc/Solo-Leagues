@@ -1,19 +1,19 @@
-1. @stambul65: 7913
-2. @DarkOnCrack: 2903 (1.2x boost next arena)
+1. @stambul65: 7956 (2.0x boost next arena)
+2. @DarkOnCrack: 2903
 3. @tomkruz88: 1345
-4. @Conrad_GAGNON: 1332 (1.5x boost next arena)
-5. @dadada112: 1171
-6. @schwarzerrabe: 1130
+4. @Conrad_GAGNON: 1332
+5. @dadada112: 1189 (1.7x boost next arena)
+6. @schwarzerrabe: 1140 (1.4x boost next arena)
 7. @tunu2011: 1080
-8. @manyathela2250: 1051 (1.8x boost next arena)
+8. @manyathela2250: 1051
 9. @kubak5: 829
 10. @Scarfire: 611
 11. @LOST_IN_FUTURE: 543
 12. @mang0sunr1s3: 540
-13. @Coup_de_Grace: 438 (2.0x boost next arena)
+13. @Coup_de_Grace: 482 (1.8x boost next arena)
 14. @agrzelak: 400
 15. @Pejton_bt: 398
-16. @Konariq7: 396
+16. @Konariq7: 398
 17. @ComeToBaba1: 367
 18. @Zxycocodrile: 361
 19. @bestttttt: 357
@@ -25,7 +25,7 @@
 25. @JancoGj: 282
 26. @Livoncik: 265
 27. @Otelulvesel: 251
-28. @DutchDestroyer1989: 248 (1.7x boost next arena)
+28. @DutchDestroyer1989: 248
 29. @Juggrnaut: 246
 30. @sheun: 244
 31. @Paul_Rieger: 237
@@ -59,27 +59,27 @@
 59. @VTacademy: 100
 60. @Johnandre_29: 100
 61. @Mayangnabila: 99
-62. @dunk-master: 95
-63. @MACAN_BETAWI_KTLC: 93
-64. @GeekingKing: 93
-65. @dark_bird999: 91
-66. @chesslh: 89
-67. @chessrocker2: 87
-68. @CheesekinG7273: 85
-69. @xxxEugenxxx: 84
-70. @Player9128: 83
-71. @awoken_2021: 83
-72. @healLan: 82
-73. @Andi0412: 82
+62. @chesslh: 99 (1.5x boost next arena)
+63. @dunk-master: 95
+64. @MACAN_BETAWI_KTLC: 93
+65. @GeekingKing: 93
+66. @dark_bird999: 91
+67. @Andi0412: 91 (1.3x boost next arena)
+68. @chessrocker2: 87
+69. @CheesekinG7273: 85
+70. @xxxEugenxxx: 84
+71. @Player9128: 83
+72. @awoken_2021: 83
+73. @healLan: 82
 74. @e4_und_ich_colabier: 80
 75. @bbk10s: 79
 76. @Justinsenpai: 78
 77. @seniorsw: 77
 78. @makskoval: 76
 79. @ElBasmgy: 74
-80. @rj08: 71
-81. @Aatu65536: 68
-82. @DennisBee: 67
+80. @DennisBee: 73
+81. @rj08: 71
+82. @Aatu65536: 68
 83. @Lena8892: 65
 84. @Fischer2895: 64
 85. @abdulghaffar77: 63
