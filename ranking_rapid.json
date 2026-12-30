@@ -1,17 +1,17 @@
 {
-  "last_processed_tournament": "AeNtIU65",
+  "last_processed_tournament": "zJQl9RQz",
   "players": {
     "stambul65": {
-      "points": 2465,
-      "booster": null
+      "points": 2501,
+      "booster": 2.0
     },
     "Conrad_GAGNON": {
       "points": 754,
-      "booster": 2.0
+      "booster": null
     },
     "DarkOnCrack": {
-      "points": 427,
-      "booster": 1.5
+      "points": 448,
+      "booster": 1.9
     },
     "Mayangnabila": {
       "points": 395,
@@ -34,8 +34,8 @@
       "booster": null
     },
     "Ozgur3838": {
-      "points": 202,
-      "booster": 1.9
+      "points": 215,
+      "booster": 1.8
     },
     "kubak5": {
       "points": 162,
@@ -94,7 +94,7 @@
       "booster": null
     },
     "Knightinthenight123": {
-      "points": 76,
+      "points": 78,
       "booster": null
     },
     "Ochesage": {
@@ -102,8 +102,8 @@
       "booster": null
     },
     "german11": {
-      "points": 70,
-      "booster": 1.7
+      "points": 75,
+      "booster": 1.2
     },
     "matewasfate": {
       "points": 68,
@@ -129,24 +129,24 @@
       "points": 50,
       "booster": null
     },
+    "mfarraj": {
+      "points": 47,
+      "booster": null
+    },
     "DAW8718": {
       "points": 46,
       "booster": null
-    },
-    "mfarraj": {
-      "points": 44,
-      "booster": 1.8
     },
     "Slightly_Under_2800": {
       "points": 43,
       "booster": null
     },
+    "jonachess2015": {
+      "points": 43,
+      "booster": 1.5
+    },
     "letsplaywithgm": {
       "points": 42,
-      "booster": null
-    },
-    "jonachess2015": {
-      "points": 40,
       "booster": null
     },
     "okoh11122233": {
@@ -157,16 +157,16 @@
       "points": 34,
       "booster": null
     },
+    "opg_huda": {
+      "points": 33,
+      "booster": 1.6
+    },
     "Dev_of_YouTube": {
       "points": 32,
       "booster": null
     },
     "DUKE_101": {
       "points": 32,
-      "booster": null
-    },
-    "opg_huda": {
-      "points": 30,
       "booster": null
     },
     "hameidi-moussa": {
@@ -295,7 +295,7 @@
     },
     "Nasim3": {
       "points": 18,
-      "booster": 1.3
+      "booster": null
     },
     "O99_KTLC": {
       "points": 17,
@@ -380,6 +380,10 @@
     "BlueNinjago": {
       "points": 12,
       "booster": null
+    },
+    "Scarfire": {
+      "points": 12,
+      "booster": 1.4
     },
     "timothyemmanuel": {
       "points": 11,
@@ -493,10 +497,6 @@
       "points": 8,
       "booster": null
     },
-    "Scarfire": {
-      "points": 8,
-      "booster": 1.6
-    },
     "ZoTsihoarana": {
       "points": 7,
       "booster": null
@@ -581,6 +581,10 @@
       "points": 6,
       "booster": null
     },
+    "Patzerenus": {
+      "points": 6,
+      "booster": 1.1
+    },
     "longsonicc": {
       "points": 5,
       "booster": null
@@ -604,6 +608,10 @@
     "mi5ryinyoureyes": {
       "points": 5,
       "booster": null
+    },
+    "Edgar-H-H": {
+      "points": 5,
+      "booster": 1.7
     },
     "Atharv_2008": {
       "points": 4,
@@ -674,10 +682,6 @@
       "booster": null
     },
     "Ramphoma": {
-      "points": 4,
-      "booster": null
-    },
-    "Patzerenus": {
       "points": 4,
       "booster": null
     },
@@ -812,6 +816,10 @@
     "KingLover77": {
       "points": 3,
       "booster": null
+    },
+    "samcgupta": {
+      "points": 3,
+      "booster": 1.3
     },
     "kenedyKimutai": {
       "points": 2,
@@ -963,7 +971,7 @@
     },
     "Jecapaulogy": {
       "points": 2,
-      "booster": 1.4
+      "booster": null
     },
     "NOELIAP11": {
       "points": 1,
@@ -1455,11 +1463,27 @@
     },
     "KYRBO_Poyo77": {
       "points": 0,
-      "booster": 1.2
+      "booster": null
     },
     "AyushPradeep": {
       "points": 0,
-      "booster": 1.1
+      "booster": null
+    },
+    "Eliphus0004": {
+      "points": 0,
+      "booster": null
+    },
+    "WinterQueenX": {
+      "points": 0,
+      "booster": null
+    },
+    "Sah2calebb": {
+      "points": 0,
+      "booster": null
+    },
+    "Sausti": {
+      "points": 0,
+      "booster": null
     }
   },
   "processed_tournaments": [
