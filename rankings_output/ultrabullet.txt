@@ -1,24 +1,24 @@
-1. @DarkOnCrack: 8585
-2. @AndiPeak: 1033 (1.8x boost next arena)
-3. @checknight1: 949 (1.7x boost next arena)
+1. @DarkOnCrack: 8680 (1.9x boost next arena)
+2. @checknight1: 1132 (2.0x boost next arena)
+3. @AndiPeak: 1033
 4. @Chess_Training_2021: 648
 5. @TacticalMonkey: 631
 6. @VariantsMain: 604
 7. @Cupidust123: 598
-8. @Hufflewitz: 520
-9. @Nathanael01: 489
-10. @LucienTupin: 453
-11. @RodriFK: 436
-12. @ElBasmgy: 434 (1.9x boost next arena)
+8. @ElBasmgy: 536 (1.8x boost next arena)
+9. @Hufflewitz: 520
+10. @Nathanael01: 489
+11. @LucienTupin: 453
+12. @RodriFK: 436
 13. @goatinhisownvenue: 431
 14. @EEAguitarn1: 425
 15. @Nikitosik1708: 413
 16. @cHaKrA25: 391
-17. @zooz-Zerk: 346
+17. @zooz-Zerk: 380 (1.5x boost next arena)
 18. @Cold_Sewy12: 345
 19. @ChessClassic_555: 339
-20. @DRUHA12: 325
-21. @ItsmeNiranjan1: 325
+20. @ItsmeNiranjan1: 330 (1.2x boost next arena)
+21. @DRUHA12: 325
 22. @Ficheal: 324
 23. @silentWysteriYa: 320
 24. @KARSENIY: 318
@@ -31,12 +31,12 @@
 31. @mike-bear: 251
 32. @Nuraliii: 242
 33. @GT2RSWeissach: 221
-34. @TwistxdYT: 208
-35. @GoatedP: 208
-36. @Chesschamps15: 206
-37. @Conrad_Gagnon: 202
-38. @mrsst: 200
-39. @sinrevancha: 174
+34. @sinrevancha: 218 (1.6x boost next arena)
+35. @TwistxdYT: 208
+36. @GoatedP: 208
+37. @Chesschamps15: 206
+38. @Conrad_Gagnon: 202
+39. @mrsst: 200
 40. @vwz: 168
 41. @Anon1mouse: 167
 42. @rafaelpoulet: 160
@@ -65,10 +65,10 @@
 65. @DireDawn: 120
 66. @MatthevG: 120
 67. @berko123: 119
-68. @affections: 119 (1.4x boost next arena)
+68. @affections: 119
 69. @Chonma: 118
 70. @LionelRonaldo_107: 118
-71. @jet88: 114 (2.0x boost next arena)
+71. @jet88: 114
 72. @DarshanMandya19: 111
 73. @knepachi: 109
 74. @Little_Master_2012: 108
